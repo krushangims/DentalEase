@@ -1,0 +1,46 @@
+# Core framework
+fastapi==0.109.2
+uvicorn==0.27.1
+python-multipart==0.0.9
+
+# Database
+sqlalchemy==2.0.27
+alembic==1.13.1
+psycopg2-binary==2.9.9
+
+# Auth & security
+python-jose==3.3.0
+cryptography==42.0.2
+passlib==1.7.4
+bcrypt==4.1.2
+
+# Validation & settings
+pydantic==2.6.1
+pydantic-settings==2.2.1
+email-validator==2.1.0.post1
+
+# Rate limiting
+slowapi==0.1.9
+
+# HTTP client
+httpx==0.26.0
+requests==2.31.0
+
+# Utilities
+python-dotenv==1.0.1
+PyYAML==6.0.1
+# QR code for two-step sign-in setup (pure Python, no other packages)
+segno==1.6.1
+
+# AI-generated additional dependencies
+itsdangerous==2.1.2
+openai>=1.30
+
+# Build tools (required for some packages)
+setuptools>=68.0.0
+wheel>=0.42.0
+starlette
+zoneinfo
+
+# Required by the injected compliance layer.
+passlib[bcrypt]>=1.7.4

@@ -1,0 +1,20 @@
+// Auto-generated service index
+export { analyticsService } from './analyticsService';
+export { appointmentService } from './appointmentService';
+export { billingService } from './billingService';
+export { dentalService } from './dentalService';
+export { ehrService } from './ehrService';
+export { fileUploadService } from './fileUploadService';
+export { healthGoalsService } from './healthGoalsService';
+export { healthMonitoringService } from './healthMonitoringService';
+export { homeworkTasksService } from './homeworkTasksService';
+export { medicalImagingService } from './medicalImagingService';
+export { patientService } from './patientService';
+export { patientPortalService } from './patientPortalService';
+export { prescriptionService } from './prescriptionService';
+export { resourceLibraryService } from './resourceLibraryService';
+export { staffService } from './staffService';
+export { subscriptionBillingService } from './subscriptionBillingService';
+export { telemedicineService } from './telemedicineService';
+export { treatmentPlansService } from './treatmentPlansService';
+export { userService } from './userService';
